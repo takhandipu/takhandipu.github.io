@@ -86,6 +86,13 @@
 .Mingkai, .Weingarten, .Tawhid, .Wenxuan {
   text-decoration: underline;
 }
+/* Paper titles in italic; venue and publisher upright (as in the CV) */
+.title {
+  font-style: italic;
+}
+.booktitle, .journal, .publisher {
+  font-style: normal;
+}
 /*
 .Yuxuan, .Sara, .Saba, .Braun, .Yuhan {
   color: green;
@@ -124,11 +131,11 @@
     <ul> <li>
       <span class="if journal !nolink">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> -->
-            <span style="text-decoration: underline;" class="title"></span>,
+            <span class="title"></span>,
         <!-- </a> -->
       </span>
       <span class="if title">
-            <span style="text-decoration: underline;" class="title"></span>,
+            <span class="title"></span>,
       </span>
       <div class="if author">
         <span class="author"><span class="first"></span> <span class="last"></span></span> 

@@ -248,7 +248,7 @@ margin-top: -12%;
 </ul>
 </section>
 <section class="even" id="publications">
-<h1>Selected Recent Publications</h1>
+<h1>Selected Recent Publications <a href="publications.html" style="font-size: 1rem">(full list)</a></h1>
 <p style="font-size: 14px">Underlined authors are PhD students I advise.</p>
 <style>
 .Tanvir {
@@ -257,6 +257,13 @@ margin-top: -12%;
 /* PhD students I advise (unique name tokens; "Li"/"Xu" alone would match other authors) */
 .Mingkai, .Weingarten, .Tawhid, .Wenxuan {
   text-decoration: underline;
+}
+/* Paper titles in italic; venue and publisher upright (as in the CV) */
+.title {
+  font-style: italic;
+}
+.booktitle, .journal, .publisher {
+  font-style: normal;
 }
 .award {
   color: #CB4154;
@@ -289,7 +296,7 @@ margin-top: -12%;
     <ul> <li>
 
       <span class="">
-            <span style="text-decoration: underline;" class="title">WaldBrand: Efficient Memory Type Profiling via Hardware-Software Co-Design</span>,
+            <span class="title">WaldBrand: Efficient Memory Type Profiling via Hardware-Software Co-Design</span>,
       </span>
       <div class="">
         <span class="author"><span class="Matthew Edwin Weingarten"><span class="first">Matthew Edwin</span> <span class="last">Weingarten</span></span>, <span class="Donovan Sproule"><span class="first">Donovan</span> <span class="last">Sproule</span></span>, <span class="Snehasish Kumar"><span class="first">Snehasish</span> <span class="last">Kumar</span></span>, <span class="Teresa Johnson"><span class="first">Teresa</span> <span class="last">Johnson</span></span>, <span class="Xinliang David Li"><span class="first">Xinliang David</span> <span class="last">Li</span></span><span class="bibtex_js_conjunction">, and</span> <span class="Tanvir Ahmed Khan"><span class="first">Tanvir Ahmed</span> <span class="last">Khan</span></span></span>
@@ -341,7 +348,7 @@ margin-top: -12%;
     <ul> <li>
 
       <span class="">
-            <span style="text-decoration: underline;" class="title">NanoTag: Systems Support for Efficient Byte-Granular Overflow Detection on ARM MTE</span>,
+            <span class="title">NanoTag: Systems Support for Efficient Byte-Granular Overflow Detection on ARM MTE</span>,
       </span>
       <div class="">
         <span class="author"><span class="Mingkai Li"><span class="first">Mingkai</span> <span class="last">Li</span></span>, <span class="Hang Ye"><span class="first">Hang</span> <span class="last">Ye</span></span>, <span class="Joseph Devietti"><span class="first">Joseph</span> <span class="last">Devietti</span></span>, <span class="Suman Jana"><span class="first">Suman</span> <span class="last">Jana</span></span><span class="bibtex_js_conjunction">, and</span> <span class="Tanvir Ahmed Khan"><span class="first">Tanvir Ahmed</span> <span class="last">Khan</span></span></span> 
@@ -397,7 +404,7 @@ margin-top: -12%;
     <ul> <li>
       
       <span class="">
-            <span style="text-decoration: underline;" class="title">Wax: Optimizing Data Center Applications With Stale Profile</span>,
+            <span class="title">Wax: Optimizing Data Center Applications With Stale Profile</span>,
       </span>
       <div class="">
         <span class="author"><span class="Tawhid Bhuiyan"><span class="first">Tawhid</span> <span class="last">Bhuiyan</span></span>, <span class="Sumya Hoque"><span class="first">Sumya</span> <span class="last">Hoque</span></span>, <span class="Angélica Moreira"><span class="first">Angélica</span> <span class="last">Moreira</span></span><span class="bibtex_js_conjunction">, and</span> <span class="Tanvir Ahmed Khan"><span class="first">Tanvir Ahmed</span> <span class="last">Khan</span></span></span> 
@@ -455,7 +462,7 @@ margin-top: -12%;
      <ul> <li> 
      <span class="">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> --&gt;
-            <span style="text-decoration: underline;" class="title">Whisper: Profile-Guided Branch Misprediction Elimination for Data Center Applications</span>,
+            <span class="title">Whisper: Profile-Guided Branch Misprediction Elimination for Data Center Applications</span>,
         <!-- </a> --&gt;
       </span>
       
@@ -513,7 +520,7 @@ margin-top: -12%;
      <ul> <li> 
      <span class="">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> --&gt;
-            <span style="text-decoration: underline;" class="title">Twig: Profile-Guided BTB Prefetching for Data Center Applications</span>,
+            <span class="title">Twig: Profile-Guided BTB Prefetching for Data Center Applications</span>,
         <!-- </a> --&gt;
       </span>
       
@@ -572,7 +579,7 @@ margin-top: -12%;
      <ul> <li> 
      <span class="">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> --&gt;
-            <span style="text-decoration: underline;" class="title">Ripple: Profile-Guided Instruction Cache Replacement for Data Center Applications</span>,
+            <span class="title">Ripple: Profile-Guided Instruction Cache Replacement for Data Center Applications</span>,
         <!-- </a> --&gt;
       </span>
       
@@ -629,7 +636,7 @@ margin-top: -12%;
      <ul> <li> 
      <span class="">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> --&gt;
-            <span style="text-decoration: underline;" class="title">DMon: Efficient Detection and Correction of Data Locality Problems using Selective Profiling</span>,
+            <span class="title">DMon: Efficient Detection and Correction of Data Locality Problems using Selective Profiling</span>,
         <!-- </a> --&gt;
       </span>
      
@@ -690,7 +697,7 @@ margin-top: -12%;
      <ul> <li> 
      <span class="">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> --&gt;
-            <span style="text-decoration: underline;" class="title">I-SPY: Context-Driven Conditional Instruction Prefetching with Coalescing</span>,
+            <span class="title">I-SPY: Context-Driven Conditional Instruction Prefetching with Coalescing</span>,
         <!-- </a> --&gt;
       </span>
       
@@ -757,7 +764,7 @@ margin-top: -12%;
      <ul> <li> 
      <span class="">
         <!-- <a class="bibtexVar" href="paper/+BIBTEXKEY+.pdf" extra="BIBTEXKEY"> --&gt;
-            <span style="text-decoration: underline;" class="title">Huron : Hybrid False Sharing Detection and Repair</span>,
+            <span class="title">Huron : Hybrid False Sharing Detection and Repair</span>,
         <!-- </a> --&gt;
       </span>
       
